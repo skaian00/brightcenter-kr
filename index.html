@@ -1,0 +1,1304 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>브라이트 심리지원센터 | 아동·청소년 심리상담 · 정신분석 · 종합심리평가</title>
+  <meta name="description" content="브라이트 심리지원센터(Bright Psychological Support Center)는 상담학 박사·정신분석가·임상심리사 1급이 운영하는 경기 안양·온라인 심리지원센터입니다. 정신분석 상담, 아동·청소년 종합심리평가, 부모상담, 서울·경기권 교육 및 강의를 진행합니다." />
+  <meta name="keywords" content="브라이트 심리지원센터, 안양 심리상담, 정신분석 상담, 청소년 심리검사, 종합심리평가, 부모상담, 온라인 심리상담, HTP, KFD, TCI, MMPI-A, CAT, 임상심리사 1급, 상담학 박사, 미래세대통합지원연대" />
+  <meta name="author" content="브라이트 심리지원센터" />
+  <meta name="robots" content="index, follow" />
+  <!-- 네이버 서치어드바이저 인증 메타태그 (배포 후 발급받은 코드로 교체) -->
+  <!-- <meta name="naver-site-verification" content="여기에_발급받은_인증코드" /> -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="브라이트 심리지원센터 | 마음의 빛을 발견하고, 건강한 성장을 함께합니다" />
+  <meta property="og:description" content="상담학 박사·정신분석가·임상심리사 1급. 정신분석 상담, 아동·청소년 종합심리평가, 부모상담, 교육 및 강의 (경기 안양 · 온라인)" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="브라이트 심리지원센터" />
+  <link rel="canonical" href="https://brightcenter.kr/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "브라이트 심리지원센터",
+    "alternateName": "Bright Psychological Support Center",
+    "description": "상담학 박사·정신분석가·임상심리사 1급·평생교육사가 운영하는 아동·청소년 심리상담, 정신분석 상담, 종합심리평가, 부모상담 및 교육·강의 기관",
+    "url": "https://brightcenter.kr/",
+    "email": "mailto:sungmian@gmail.com",
+    "areaServed": ["경기도 안양시", "서울특별시", "경기도", "온라인"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "사단법인 미래세대통합지원연대",
+      "url": "https://www.futureyouth.co.kr"
+    },
+    "medicalSpecialty": "Psychology",
+    "sameAs": [
+      "https://blog.naver.com/restcenter"
+    ]
+  }
+  </script>
+
+  <style>
+    /*
+     * Three possible physical inspirations:
+     * 1. Sunlit counseling room: warm ivory plaster wall, deep forest-sage plant leaves, natural oak table, golden afternoon light.
+     * 2. Clinical leather journal: dark espresso cover, stitched cream spine, brass clasp.
+     * 3. Public clinic noticeboard: cool slate frame, crisp white pinned cards.
+     * Chosen: #1 Sunlit counseling room — matches the brochure's sprouting-leaf logo (teal-green figures + golden center leaf)
+     * and the center's warm, unhurried philosophy ("말하기 어려운 마음도 서두르지 않겠습니다").
+     */
+    :root {
+      --bg: #FBF9F4;
+      --surface: #FFFFFF;
+      --sage-soft: #EEF4F0;
+      --sage-mid: #DCE8E1;
+      --teal: #1B6B5C;
+      --teal-dark: #134E43;
+      --gold: #D9A818;
+      --gold-soft: #FAF2D6;
+      --ink: #1D2B3A;
+      --ink-soft: #435364;
+      --ink-muted: #667584;
+      --line: #E4E6E0;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 8px 28px rgba(27, 52, 46, 0.06);
+      --maxw: 1080px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131B19;
+        --surface: #1A2522;
+        --sage-soft: #1F2E2A;
+        --sage-mid: #283A35;
+        --teal: #58B49E;
+        --teal-dark: #75C9B5;
+        --gold: #E6BE42;
+        --gold-soft: #312B16;
+        --ink: #F2F4F1;
+        --ink-soft: #C9D2CE;
+        --ink-muted: #98A6A1;
+        --line: #2B3B36;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.68;
+      letter-spacing: -0.012em;
+      overflow-x: hidden;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Hahmlet", "Pretendard", serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 249, 244, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    @media (prefers-color-scheme: dark) {
+      .topbar { background: rgba(19, 27, 25, 0.92); }
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand-ko {
+      font-family: "Hahmlet", serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .brand-en {
+      font-size: 9px;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .nav-cta:active { transform: scale(0.97); }
+    @media (min-width: 760px) {
+      .nav-links { display: flex; }
+      .brand-ko { font-size: 18px; }
+      .brand-en { font-size: 10px; }
+    }
+
+    /* Quick mobile anchor bar */
+    .subnav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 20px 12px;
+      scrollbar-width: none;
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .subnav::-webkit-scrollbar { display: none; }
+    .subnav a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0 13px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--ink-soft);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    @media (min-width: 760px) {
+      .subnav { display: none; }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 36px 0 42px;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(217, 168, 24, 0.14), transparent 36%),
+        radial-gradient(circle at 12% 85%, rgba(27, 107, 92, 0.10), transparent 42%),
+        var(--bg);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 820px) {
+      .hero { padding: 64px 0 68px; }
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 44px;
+      }
+    }
+    .partner-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-mid);
+      color: var(--teal-dark);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .partner-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex: 0 0 7px;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(28px, 6.8vw, 44px);
+      line-height: 1.32;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .hero h1 mark {
+      background: none;
+      color: var(--teal);
+      position: relative;
+      display: inline-block;
+    }
+    .hero h1 mark::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 2px;
+      height: 8px;
+      background: rgba(217, 168, 24, 0.25);
+      z-index: -1;
+      border-radius: 4px;
+    }
+    .hero-sub {
+      margin: 0 0 24px;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(27, 107, 92, 0.22);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--line);
+    }
+    .hero-meta {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .hero-logo-big {
+      width: 112px;
+      height: 106px;
+      margin: 0 auto 12px;
+      display: block;
+    }
+    .hero-card-title {
+      font-family: "Hahmlet", serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+    .hero-card-en {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 600;
+      margin: 0 0 18px;
+    }
+    .hero-quote {
+      margin: 0;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--sage-soft);
+      color: var(--teal-dark);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* Section */
+    section {
+      padding: 46px 0;
+    }
+    @media (min-width: 760px) {
+      section { padding: 62px 0; }
+    }
+    .sec-soft {
+      background: var(--sage-soft);
+      border-top: 1px solid var(--sage-mid);
+      border-bottom: 1px solid var(--sage-mid);
+    }
+    .sec-head {
+      margin-bottom: 26px;
+    }
+    .sec-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 5vw, 30px);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .sec-head p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-soft);
+      max-width: 660px;
+    }
+
+    /* Refined Editorial About */
+    .editorial-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      border-top: 1.5px solid var(--ink);
+      padding-top: 30px;
+    }
+    @media (min-width: 820px) {
+      .editorial-wrap {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 56px;
+        align-items: start;
+      }
+    }
+    .editorial-lead {
+      font-family: "Hahmlet", serif;
+      font-size: clamp(20px, 3.6vw, 26px);
+      line-height: 1.52;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0 0 20px;
+      letter-spacing: -0.02em;
+    }
+    .editorial-body {
+      font-size: 15px;
+      line-height: 1.82;
+      color: var(--ink-soft);
+      margin: 0 0 14px;
+      max-width: 560px;
+    }
+    .editorial-meta {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 14px;
+    }
+    .meta-cell span {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .meta-cell strong {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .cred-index {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+    .cred-index li {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 10px;
+      align-items: baseline;
+      padding: 15px 4px;
+      border-bottom: 1px solid var(--line);
+    }
+    .cred-no {
+      font-family: "Hahmlet", serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+    .cred-name {
+      font-family: "Hahmlet", serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+      display: block;
+      line-height: 1.3;
+    }
+    .cred-sub {
+      display: block;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .cred-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin: 0 0 12px;
+    }
+
+    /* Service Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 760px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+    .service-num {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+    .service-card h3 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--ink);
+    }
+    .service-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .service-card ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      display: grid;
+      gap: 5px;
+    }
+    .service-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--teal-dark);
+    }
+
+    /* Deep Dive Tabs (Psychoanalysis / Tests) */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 720px) {
+      .check-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .check-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 14.2px;
+      color: var(--ink-soft);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .check-mark {
+      color: var(--teal);
+      font-weight: 800;
+      flex: 0 0 auto;
+    }
+
+    /* Test List */
+    .test-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 720px) {
+      .test-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    }
+    .test-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .test-item:hover {
+      border-color: var(--teal);
+      transform: translateY(-2px);
+    }
+    .test-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+    .test-title {
+      font-family: "Hahmlet", serif;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .test-desc {
+      font-size: 13.8px;
+      color: var(--ink-soft);
+    }
+    .test-link {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    /* Blog Essays */
+    .essay-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 760px) {
+      .essay-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    }
+    .essay-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .essay-card:hover {
+      border-color: var(--teal);
+      transform: translateY(-2px);
+    }
+    .essay-cat {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+    .essay-title {
+      font-family: "Hahmlet", serif;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .essay-excerpt {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+    }
+
+    /* Process */
+    .steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 760px) {
+      .steps { grid-template-columns: repeat(4, 1fr); }
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px 18px;
+    }
+    .step-no {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .step h3 {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      color: var(--ink);
+    }
+    .step p {
+      margin: 0;
+      font-size: 13.8px;
+      color: var(--ink-soft);
+    }
+
+    /* Notice / Safety */
+    .notice-box {
+      margin-top: 20px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--gold-soft);
+      color: var(--ink);
+      font-size: 13.8px;
+      line-height: 1.65;
+    }
+
+    /* Contact */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    @media (min-width: 760px) {
+      .contact-card {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: center;
+        padding: 36px 34px;
+      }
+    }
+    .contact-info {
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .contact-info strong {
+      color: var(--ink);
+      margin-right: 6px;
+    }
+    .contact-btns {
+      display: grid;
+      gap: 10px;
+    }
+
+    /* Partner Banner */
+    .partner-banner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 24px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+    @media (min-width: 720px) {
+      .partner-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    /* Footer */
+    footer {
+      padding: 32px 0 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    @media (min-width: 720px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="브라이트 심리지원센터 홈">
+        <svg class="brand-logo" viewBox="0 0 100 94" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- center golden leaf -->
+          <path d="M50 6 C57 18, 57 31, 50 40 C43 31, 43 18, 50 6 Z" fill="#E6B81A"/>
+          <!-- left leaves -->
+          <path d="M36 17 C38 25, 34 33, 27 36 C25 28, 29 20, 36 17 Z" fill="#1B6B5C"/>
+          <path d="M21 29 C26 35, 25 43, 19 48 C15 41, 16 33, 21 29 Z" fill="#2A7D62"/>
+          <path d="M12 46 C19 49, 21 56, 17 62 C11 59, 9 52, 12 46 Z" fill="#1B6B5C"/>
+          <!-- right leaves -->
+          <path d="M64 17 C71 20, 75 28, 73 36 C66 33, 62 25, 64 17 Z" fill="#1B6B5C"/>
+          <path d="M79 29 C84 33, 85 41, 81 48 C75 43, 74 35, 79 29 Z" fill="#2A7D62"/>
+          <path d="M88 46 C91 52, 89 59, 83 62 C79 56, 81 49, 88 46 Z" fill="#1B6B5C"/>
+          <!-- two reaching figures forming tree trunk -->
+          <circle cx="38" cy="48" r="5" fill="#1B6B5C"/>
+          <path d="M23 51 C29 53, 36 58, 42 63 C48 69, 49 79, 47 90 L35 90 C38 80, 38 71, 32 64 C28 60, 24 56, 23 51 Z" fill="#1B6B5C"/>
+          <circle cx="62" cy="52" r="4.5" fill="#2A7D62"/>
+          <path d="M75 53 C70 55, 64 60, 59 65 C54 71, 53 80, 54 90 L65 90 C63 81, 64 73, 69 67 C73 62, 75 58, 75 53 Z" fill="#2A7D62"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-ko">브라이트 심리지원센터</span>
+          <span class="brand-en">BRIGHT PSYCHOLOGICAL SUPPORT CENTER</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#about">센터 소개</a>
+        <a href="#services">상담·검사</a>
+        <a href="#articles">마음의 글</a>
+        <a href="#partner">협력기관</a>
+      </nav>
+      <a class="nav-cta" href="#contact">상담 문의</a>
+    </div>
+  </header>
+
+  <nav class="subnav" aria-label="빠른 이동">
+    <a href="#about">센터 소개</a>
+    <a href="#services">상담·검사</a>
+    <a href="#deep">정신분석 · 검사</a>
+    <a href="#articles">마음의 글</a>
+    <a href="#partner">미래세대연대</a>
+    <a href="#contact">문의 안내</a>
+  </nav>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <a class="partner-line" href="#partner">
+            <span class="partner-dot" aria-hidden="true"></span>
+            사단법인 미래세대통합지원연대 협력기관
+          </a>
+          <h1>마음의 빛을 발견하고,<br/><mark>건강한 성장</mark>을 함께합니다.</h1>
+          <p class="hero-sub">
+            증상만을 빠르게 없애기보다 한 사람이 살아온 시간과 관계, 그 안에서 형성된 마음의 의미를 함께 이해합니다.
+            경기 안양 대면과 온라인 상담, 그리고 서울·경기권 기관·학교·부모교육 강의를 함께 운영합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">상담·강의 문의하기</a>
+            <a class="btn btn-secondary" href="https://blog.naver.com/restcenter" target="_blank" rel="noopener">네이버 블로그 보기</a>
+          </div>
+          <div class="hero-meta">
+            <span>아동·청소년 심리상담</span>
+            <span>종합심리평가</span>
+            <span>정신분석 상담</span>
+            <span>부모상담 · 출강</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="브라이트 심리지원센터 로고와 철학">
+          <svg class="hero-logo-big" viewBox="0 0 100 94" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M50 6 C57 18, 57 31, 50 40 C43 31, 43 18, 50 6 Z" fill="#E6B81A"/>
+            <path d="M36 17 C38 25, 34 33, 27 36 C25 28, 29 20, 36 17 Z" fill="#1B6B5C"/>
+            <path d="M21 29 C26 35, 25 43, 19 48 C15 41, 16 33, 21 29 Z" fill="#2A7D62"/>
+            <path d="M12 46 C19 49, 21 56, 17 62 C11 59, 9 52, 12 46 Z" fill="#1B6B5C"/>
+            <path d="M64 17 C71 20, 75 28, 73 36 C66 33, 62 25, 64 17 Z" fill="#1B6B5C"/>
+            <path d="M79 29 C84 33, 85 41, 81 48 C75 43, 74 35, 79 29 Z" fill="#2A7D62"/>
+            <path d="M88 46 C91 52, 89 59, 83 62 C79 56, 81 49, 88 46 Z" fill="#1B6B5C"/>
+            <circle cx="38" cy="48" r="5" fill="#1B6B5C"/>
+            <path d="M23 51 C29 53, 36 58, 42 63 C48 69, 49 79, 47 90 L35 90 C38 80, 38 71, 32 64 C28 60, 24 56, 23 51 Z" fill="#1B6B5C"/>
+            <circle cx="62" cy="52" r="4.5" fill="#2A7D62"/>
+            <path d="M75 53 C70 55, 64 60, 59 65 C54 71, 53 80, 54 90 L65 90 C63 81, 64 73, 69 67 C73 62, 75 58, 75 53 Z" fill="#2A7D62"/>
+          </svg>
+          <p class="hero-card-title">브라이트 심리지원센터</p>
+          <p class="hero-card-en">BRIGHT PSYCHOLOGICAL SUPPORT CENTER</p>
+          <p class="hero-quote">
+            “말하기 어려운 마음도 서두르지 않겠습니다.<br/>
+            쉽게 설명되지 않는 감정도 함부로 판단하지 않겠습니다.<br/>
+            마음이 보이면, 새로운 방향도 보이기 시작합니다.”
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About (Refined Editorial) -->
+    <section id="about" class="sec-soft">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>센터 소개</h2>
+          <p>정신분석적 깊이와 표준화된 심리평가의 균형으로, 한 사람의 삶에 조용히 닿습니다.</p>
+        </div>
+        <div class="editorial-wrap">
+          <div>
+            <p class="editorial-lead">
+              “겉으로 드러난 행동 너머,<br/>
+              오래 쌓여 온 마음의 결을<br/>
+              함께 읽어 냅니다.”
+            </p>
+            <p class="editorial-body">
+              브라이트 심리지원센터는 반복되는 관계의 갈등, 설명하기 어려운 불안과 우울,
+              청소년의 정서 변화와 주의집중 문제를 증상 하나로 재단하지 않습니다.
+            </p>
+            <p class="editorial-body">
+              개인이 살아온 시간과 발달 과정, 보호자·청소년 면담, 표준화된 심리검사를
+              균형 있게 살피며 서두르지 않는 속도로 함께 방향을 찾습니다.
+            </p>
+            <div class="editorial-meta">
+              <div class="meta-cell">
+                <span>상담 지역</span>
+                <strong>경기 안양 · 온라인</strong>
+              </div>
+              <div class="meta-cell">
+                <span>교육 · 출강</span>
+                <strong>서울 · 경기권 기관</strong>
+              </div>
+              <div class="meta-cell">
+                <span>소속 연대</span>
+                <strong>미래세대통합지원연대</strong>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="cred-eyebrow">전문 자격 및 전문 분야</p>
+            <ol class="cred-index">
+              <li>
+                <span class="cred-no">01</span>
+                <span>
+                  <span class="cred-name">상담학 박사</span>
+                  <span class="cred-sub">이론과 임상을 아우르는 심층 상담·연구 기반</span>
+                </span>
+              </li>
+              <li>
+                <span class="cred-no">02</span>
+                <span>
+                  <span class="cred-name">정신분석가</span>
+                  <span class="cred-sub">반복되는 관계 패턴과 무의식적 정서 작업</span>
+                </span>
+              </li>
+              <li>
+                <span class="cred-no">03</span>
+                <span>
+                  <span class="cred-name">임상심리사 1급</span>
+                  <span class="cred-sub">표준화 종합심리평가 및 전문 해석상담</span>
+                </span>
+              </li>
+              <li>
+                <span class="cred-no">04</span>
+                <span>
+                  <span class="cred-name">평생교육사</span>
+                  <span class="cred-sub">부모교육 · 공공기관 · 평생학습 프로그램 설계</span>
+                </span>
+              </li>
+              <li>
+                <span class="cred-no">05</span>
+                <span>
+                  <span class="cred-name">아동·청소년 교육·상담 전문가</span>
+                  <span class="cred-sub">사춘기 정서 · 학습 · 가족관계 통합 지원</span>
+                </span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>상담 · 심리평가 · 교육 안내</h2>
+          <p>상담 목적과 현재 상태를 함께 살펴본 뒤, 가장 알맞은 방향과 속도로 진행합니다.</p>
+        </div>
+        <div class="grid-2">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>정신분석 상담</h3>
+            <p>반복되는 마음의 패턴과 관계의 뿌리를 깊이 이해하고, 현재의 삶에서 새로운 선택을 가능하게 하는 상담입니다.</p>
+            <ul>
+              <li>반복되는 관계 갈등과 상처, 의존과 거리두기</li>
+              <li>이유를 알기 어려운 불안·우울·자기비난</li>
+              <li>완벽주의 부담, 죄책감, 상실과 애도</li>
+              <li>감정 조절과 자기 이해를 위한 심층 상담</li>
+            </ul>
+            <div class="service-foot">주 1회 · 회기당 50분 기본 (빈도·기간 협의, 온라인 가능)</div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>아동·청소년 종합심리평가</h3>
+            <p>청소년기의 정서·주의집중·기질·성격·가족관계를 다각도로 살피는 체계적인 심리평가입니다.</p>
+            <ul>
+              <li>기질·성격: TCI 검사 / 정서·인성: MMPI-A</li>
+              <li>우울·불안: K-CDI 2 · RCMAS-2</li>
+              <li>주의집중·자기조절: CAT 종합주의력검사</li>
+              <li>표현·관계 탐색: HTP · KFD · SCT · 로르샤흐 · CBCL·YSR</li>
+            </ul>
+            <div class="service-foot">면담 · 발달 정보 · 표준화 검사 · 행동관찰 통합 해석</div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>부모상담 · 검사 해석상담</h3>
+            <p>아이를 있는 그대로 이해하고, 비난이나 다그침 대신 마음에 닿는 소통과 격려로 관계를 회복하도록 돕습니다.</p>
+            <ul>
+              <li>심리검사 결과에 대한 쉽고 균형 잡힌 해석</li>
+              <li>사춘기 자녀의 변화와 뇌·정서 발달 이해</li>
+              <li>양육 과정의 죄책감과 부모 번아웃 돌봄</li>
+              <li>가정 내 의사소통 방향 함께 설계</li>
+            </ul>
+            <div class="service-foot">보호자 단독 상담 및 온라인 해석상담 가능</div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>교육 및 강의 (출강)</h3>
+            <p>학교, 도서관, 청소년 기관, 평생학습기관과 함께하는 맞춤형 심리교육·부모교육 프로그램입니다.</p>
+            <ul>
+              <li>청소년 정신건강·자기이해·미래설계 워크숍</li>
+              <li>학부모 대상 「청소년의 정신건강과 부모의 역할」 특강</li>
+              <li>사춘기 소통, 중독 예방, 감정 조절 교육</li>
+              <li>서울·경기권 및 협의 지역 기관 출강</li>
+            </ul>
+            <div class="service-foot">대상 연령 · 회기 수 · 주제 맞춤 구성</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Dive Tabs -->
+    <section id="deep" class="sec-soft">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>자세히 알아보기</h2>
+          <p>정신분석 상담이 필요한 순간과 블로그에 연재된 「청소년 심리검사 이야기」를 한곳에 모았습니다.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="상세 정보 탭">
+          <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-psy" id="tab-psy">정신분석 상담이 도움될 때</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-tests" id="tab-tests">청소년 심리검사 이야기</button>
+        </div>
+
+        <div id="panel-psy" class="tab-panel active" role="tabpanel" aria-labelledby="tab-psy">
+          <div class="check-grid">
+            <div class="check-item"><span class="check-mark">✓</span><span>비슷한 관계 갈등과 상처가 반복될 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>가까운 사람에게 지나치게 의존하거나 거리를 둘 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>거절과 비판에 매우 예민하게 반응할 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>이유를 알기 어려운 불안과 우울감이 지속될 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>스스로를 심하게 비난하거나 자신감이 부족할 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>감정을 표현하기 어렵거나 감정에 쉽게 압도될 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>완벽해야 한다는 부담과 죄책감이 클 때</span></div>
+            <div class="check-item"><span class="check-mark">✓</span><span>어린 시절의 상처와 가족관계가 현재에도 영향을 줄 때</span></div>
+          </div>
+          <div class="notice-box">
+            <strong>상담 시작 전 안내</strong> · 심한 우울 증상, 자해·자살 위험, 현실 판단의 어려움, 급성 정신과적 증상이 있는 경우에는 안전을 위해 정신건강의학과 진료 및 전문기관의 도움이 함께 필요할 수 있으며, 필요한 경우 연계를 안내드립니다.
+          </div>
+        </div>
+
+        <div id="panel-tests" class="tab-panel" role="tabpanel" aria-labelledby="tab-tests">
+          <div class="test-grid">
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224433928303" target="_blank" rel="noopener">
+              <span class="test-tag">정신분석 · 심리학</span>
+              <span class="test-title">방어기제 이야기</span>
+              <span class="test-desc">주지화·감정의 격리·구획화·합리화 — 마음이 자신을 지키는 방식</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224472788980" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ①</span>
+              <span class="test-title">TCI 기질·성격검사</span>
+              <span class="test-desc">우리 아이는 왜 이렇게 예민할까요? 기질과 성격으로 보는 개인차</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224472811410" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ②</span>
+              <span class="test-title">MMPI-A 다면적 인성검사</span>
+              <span class="test-desc">왜 속마음을 이야기하지 않을까요? 정서와 심리적 특성 폭넓게 보기</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224472985490" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ④</span>
+              <span class="test-title">SCT 문장완성검사</span>
+              <span class="test-desc">차마 말하지 못한 아이의 생각과 감정을 자연스럽게 탐색하는 도구</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224473027624" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ⑤</span>
+              <span class="test-title">HTP · KFD 그림검사</span>
+              <span class="test-desc">해석보다 이해를 먼저 — 그림으로 나누는 아이와 가족의 이야기</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224473045840" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ⑥</span>
+              <span class="test-title">로르샤흐 검사 (R-PAS)</span>
+              <span class="test-desc">잉크 얼룩을 통해 살펴보는 청소년의 생각과 감정 처리 방식</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224473064542" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ⑦</span>
+              <span class="test-title">CBCL · YSR 행동평가척도</span>
+              <span class="test-desc">부모가 보는 아이와 아이가 느끼는 자신의 모습 차이 이해하기</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224473078605" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ⑧</span>
+              <span class="test-title">CAT 종합주의력검사</span>
+              <span class="test-desc">집중력이 부족한 걸까요, 다른 이유일까요? 주의집중과 자기조절</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+            <a class="test-item" href="https://m.blog.naver.com/restcenter/224473102127" target="_blank" rel="noopener">
+              <span class="test-tag">심리검사 ⑨</span>
+              <span class="test-title">K-CDI 2 · RCMAS-2 검사</span>
+              <span class="test-desc">사춘기라서 예민한 걸까요, 우울·불안일까요? 정서적 어려움 살피기</span>
+              <span class="test-link">블로그 글 읽기 →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>진행 절차</h2>
+          <p>처음 문을 두드리시는 분도 부담 없이 시작할 수 있도록, 차분하고 단순한 절차로 함께합니다.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no">1</span>
+            <h3>상담·평가 문의</h3>
+            <p>네이버 블로그 톡톡 또는 비공개 댓글로 상담 목적과 희망 방식을 남겨 주세요.</p>
+          </div>
+          <div class="step">
+            <span class="step-no">2</span>
+            <h3>일정 · 방식 협의</h3>
+            <p>대면(경기 안양) 또는 온라인 여부, 회기 빈도·교육 주제를 조율합니다.</p>
+          </div>
+          <div class="step">
+            <span class="step-no">3</span>
+            <h3>초기 면담 · 평가</h3>
+            <p>현재의 어려움과 배경을 충분히 들으며 상담 목표 또는 평가 구성을 정합니다.</p>
+          </div>
+          <div class="step">
+            <span class="step-no">4</span>
+            <h3>상담 · 해석 · 동행</h3>
+            <p>내담자의 속도를 존중하며 마음의 패턴을 이해하고 새로운 선택을 함께 찾습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles -->
+    <section id="articles" class="sec-soft">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>마음을 위한 글</h2>
+          <p>네이버 블로그 「브라이트 심리지원센터」에서 더 많은 심리 칼럼과 이야기를 읽으실 수 있습니다.</p>
+        </div>
+        <div class="essay-grid">
+          <a class="essay-card" href="https://m.blog.naver.com/restcenter/224421711634" target="_blank" rel="noopener">
+            <span class="essay-cat">정신분석상담</span>
+            <span class="essay-title">반복되는 마음의 패턴을 이해하는 시간</span>
+            <span class="essay-excerpt">증상만 빠르게 없애기보다 어디서 시작되어 어떻게 반복되는지를 함께 바라봅니다.</span>
+          </a>
+          <a class="essay-card" href="https://blog.naver.com/PostView.naver?blogId=restcenter&logNo=224081460777" target="_blank" rel="noopener">
+            <span class="essay-cat">마음을 위한 글</span>
+            <span class="essay-title">충분히 좋은 엄마 — 완벽함이 아니라 ‘여백’을 주는 사람</span>
+            <span class="essay-excerpt">늘 ‘좋은 엄마’가 되고 싶은 마음 뒤의 부담을 내려놓고 여백을 바라보는 글.</span>
+          </a>
+          <a class="essay-card" href="https://blog.naver.com/PostView.naver?blogId=restcenter&logNo=224081454191" target="_blank" rel="noopener">
+            <span class="essay-cat">마음을 위한 글</span>
+            <span class="essay-title">죄책감에 대하여 — 나를 벌주지 않고 이해하는 법</span>
+            <span class="essay-excerpt">나를 멈추게 하는 죄책감을 천천히 들여다보고 이해로 옮겨 가는 이야기.</span>
+          </a>
+          <a class="essay-card" href="https://blog.naver.com/PostView.naver?blogId=restcenter&logNo=224081449353" target="_blank" rel="noopener">
+            <span class="essay-cat">마음을 위한 글</span>
+            <span class="essay-title">애도(哀悼)에 대하여 — 잃어버린 나를 보내주는 일</span>
+            <span class="essay-excerpt">정신분석에서 말하는 애도는 지나간 시간과 나를 천천히 보내주는 일입니다.</span>
+          </a>
+          <a class="essay-card" href="https://blog.naver.com/PostView.naver?blogId=restcenter&logNo=224082299070" target="_blank" rel="noopener">
+            <span class="essay-cat">마음을 위한 글</span>
+            <span class="essay-title">관계 안에서 힘들어하는 이들에게</span>
+            <span class="essay-excerpt">거리두기가 어려운 사람과 함께 지내야 할 때, 나를 지키는 방법을 나눕니다.</span>
+          </a>
+          <a class="essay-card" href="https://blog.naver.com/PostView.naver?blogId=restcenter&logNo=224082289622" target="_blank" rel="noopener">
+            <span class="essay-cat">마음을 위한 글</span>
+            <span class="essay-title">무기력에서 벗어나는 길은 아주 작은 움직임에서</span>
+            <span class="essay-excerpt">스스로를 몰아붙이는 대신 오늘 감당할 수 있는 작은 한 걸음을 찾아봅니다.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner -->
+    <section id="partner">
+      <div class="wrap">
+        <div class="partner-banner">
+          <div>
+            <h2 class="serif" style="margin:0 0 6px; font-size:21px;">사단법인 미래세대통합지원연대 협력기관</h2>
+            <p style="margin:0; font-size:14.2px; color:var(--ink-soft);">
+              “사람을 잇는 연결이 더 나은 내일을 만듭니다.”<br/>
+              브라이트 심리지원센터는 아동·청소년·청년이 존중받고 건강하게 성장할 수 있도록 연대 기관들과 함께하고 있습니다.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="https://www.futureyouth.co.kr" target="_blank" rel="noopener" style="flex:0 0 auto;">연대 홈페이지 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="padding-top:10px;">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <h2 class="serif" style="margin:0 0 10px; font-size:26px;">비용 · 상담 · 강의 문의</h2>
+            <p style="margin:0 0 16px; font-size:14.8px; color:var(--ink-soft);">
+              상담·심리평가 비용과 일정, 기관 강의·부모교육 요청은 <strong>이메일</strong>로 편하게 남겨 주세요.
+              문의 내용(대상·희망 방식·일정)을 적어 주시면 확인 후 회신드립니다.
+            </p>
+            <div class="contact-info">
+              <div><strong>운영 지역</strong> 경기 안양 · 온라인 상담 가능</div>
+              <div><strong>교육 출강</strong> 서울·경기권 및 협의 지역</div>
+              <div><strong>문의 이메일</strong> <a href="mailto:sungmian@gmail.com" style="color:var(--teal); font-weight:700; text-decoration:underline; text-underline-offset:3px;">sungmian@gmail.com</a></div>
+              <div><strong>공식 블로그</strong> <a href="https://blog.naver.com/restcenter" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:3px;">blog.naver.com/restcenter</a></div>
+              <div><strong>협력 연대</strong> 사단법인 미래세대통합지원연대</div>
+            </div>
+          </div>
+          <div class="contact-btns">
+            <a class="btn btn-primary" href="mailto:sungmian@gmail.com?subject=%5B%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%EC%8B%AC%EB%A6%AC%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0%5D%20%EC%83%81%EB%8B%B4%C2%B7%EA%B0%95%EC%9D%98%20%EB%AC%B8%EC%9D%98&body=%EB%AC%B8%EC%9D%98%20%EC%9C%A0%ED%98%95(%EC%83%81%EB%8B%B4%20%2F%20%EC%8B%AC%EB%A6%AC%ED%8F%89%EA%B0%80%20%2F%20%EA%B0%95%EC%9D%98%C2%B7%EC%B6%9C%EA%B0%95)%3A%0A%EB%8C%80%EC%83%81%20%EB%B0%8F%20%ED%9D%AC%EB%A7%9D%20%EB%B0%A9%EC%8B%9D(%EB%8C%80%EB%A9%B4%C2%B7%EC%98%A8%EB%9D%BC%EC%9D%B8)%3A%0A%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%A0%95%3A%0A%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%3A%0A">이메일로 문의하기</a>
+            <button class="btn btn-secondary" type="button" id="copy-email-btn">이메일 주소 복사</button>
+            <a class="btn btn-secondary" href="https://blog.naver.com/restcenter" target="_blank" rel="noopener">네이버 블로그 바로가기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong style="color:var(--ink);">브라이트 심리지원센터</strong> · Bright Psychological Support Center<br/>
+        상담학 박사 · 정신분석가 · 임상심리사 1급 · 평생교육사
+      </div>
+      <div>
+        © 2026 브라이트 심리지원센터. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btns = document.querySelectorAll('.tab-btn');
+      const panels = document.querySelectorAll('.tab-panel');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('aria-controls');
+          btns.forEach(b => b.setAttribute('aria-selected', b === btn ? 'true' : 'false'));
+          panels.forEach(p => p.classList.toggle('active', p.id === targetId));
+        });
+      });
+      const copyBtn = document.getElementById('copy-email-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const email = 'sungmian@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(() => {
+              copyBtn.textContent = '복사됐어요 ✓';
+              setTimeout(() => { copyBtn.textContent = '이메일 주소 복사'; }, 2000);
+            }).catch(() => {
+              copyBtn.textContent = email;
+            });
+          } else {
+            copyBtn.textContent = email;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
