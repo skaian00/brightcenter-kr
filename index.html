@@ -939,6 +939,111 @@
     @media (prefers-reduced-motion: reduce) {
       .js .reveal { opacity: 1 !important; transform: none !important; transition: none; }
     }
+
+    /* Channels: Naver Blog + Instagram */
+    .channel-grid {
+      display: grid;
+      gap: 18px;
+    }
+    @media (min-width: 820px) {
+      .channel-grid { grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+    }
+    .channel-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ch-head { display: flex; align-items: center; gap: 12px; }
+    .ch-badge {
+      width: 44px; height: 44px; flex: 0 0 44px;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 12.5px;
+      letter-spacing: -0.02em;
+    }
+    .ch-badge--blog { background: #03C75A; }
+    .ch-badge--ig { background: linear-gradient(45deg, #F9CE34, #EE2A7B 55%, #6228D7); }
+    .ch-name {
+      margin: 0;
+      font-family: "Hahmlet", serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .ch-sub {
+      margin: 3px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+      word-break: break-all;
+    }
+    .ch-feed { list-style: none; margin: 0; padding: 0; }
+    .feed-item { border-top: 1px solid var(--line); }
+    .feed-item a {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 11px 2px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+    .feed-item a:hover .feed-title { color: var(--teal); }
+    .feed-thumb {
+      width: 62px; height: 62px; flex: 0 0 62px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: var(--sage-soft);
+    }
+    .ig-thumb {
+      width: 62px; height: 62px; flex: 0 0 62px;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      color: #FFFFFF;
+      background: linear-gradient(45deg, #F9CE34, #EE2A7B 55%, #6228D7);
+    }
+    .feed-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .feed-cat { font-size: 11px; font-weight: 700; color: var(--teal); letter-spacing: 0.02em; }
+    .feed-cat--ig { color: #C13584; }
+    .feed-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: keep-all;
+    }
+    .feed-date { font-size: 11.5px; color: var(--ink-muted); font-weight: 600; }
+    .feed-empty { padding: 16px 2px; font-size: 13px; color: var(--ink-muted); border-top: 1px solid var(--line); }
+    .ch-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--teal-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1px solid var(--sage-mid);
+      transition: background 0.15s ease;
+    }
+    .ch-btn:hover { background: var(--sage-mid); }
+    .ch-btn--blog { background: #03C75A; color: #FFFFFF; border-color: transparent; }
+    .ch-btn--blog:hover { background: #02b150; }
+    .ch-btn--ig { background: linear-gradient(45deg, #F9CE34, #EE2A7B 55%, #6228D7); color: #FFFFFF; border-color: transparent; }
+    .ch-btn--ig:hover { filter: brightness(1.05); }
   </style>
 </head>
 <body>
@@ -982,6 +1087,7 @@
     <a href="#services">상담·검사</a>
     <a href="#deep">정신분석 · 검사</a>
     <a href="#articles">마음의 글</a>
+    <a href="#channels">블로그·인스타</a>
     <a href="#partner">미래세대연대</a>
     <a href="#contact">문의 안내</a>
   </nav>
@@ -1355,6 +1461,56 @@
     </section>
 
     <!-- Partner -->
+    <!-- Channels: blog + instagram -->
+    <section id="channels" aria-label="블로그와 인스타그램">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>채널에서도 만나요</h2>
+          <p>네이버 블로그의 새 글과 인스타그램 도치의 심리 릴스를 이곳에서도 최신 순으로 볼 수 있어요.</p>
+        </div>
+        <div class="channel-grid">
+          <article class="channel-card">
+            <header class="ch-head">
+              <span class="ch-badge ch-badge--blog" aria-hidden="true">blog</span>
+              <div>
+                <p class="ch-name">네이버 블로그</p>
+                <p class="ch-sub">브라이트 심리지원센터 · blog.naver.com/restcenter</p>
+              </div>
+            </header>
+            <ul class="ch-feed" id="blog-feed">
+            <!-- BLOG_LATEST_START -->
+            <li class="feed-item"><a href="https://blog.naver.com/restcenter/224533738707" target="_blank" rel="noopener"><img class="feed-thumb" src="https://blogthumb.pstatic.net/MjAyNjEyMjhfMjM5/MDAxNzk4NDMwODA4NDE0.Av44QlUjlvvpr__XdokCTT9To1DxHRJ3mHZtypjn0j8g.l5q5bGzOdISJhWehL3TEF2n313hKbPL0_eOZWzcX-0Qg.JPEG/IMG%A3%DF6385.JPG?type=s3" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><span class="feed-body"><span class="feed-cat">도치의 마음상담실</span><span class="feed-title">‘긍정적으로 생각해!’ 해도 안 바뀌는 이유</span><span class="feed-date">2026.12.28</span></span></a></li>
+            <li class="feed-item"><a href="https://blog.naver.com/restcenter/224533737335" target="_blank" rel="noopener"><img class="feed-thumb" src="https://blogthumb.pstatic.net/MjAyNjEyMjhfMTk1/MDAxNzk4NDMwNzUxMzkx.YNKcVCX32fyUt5XzPGydZ-csiHuuoQdcx8xyBhlHZNIg.DgG8eCCpg2miUtSNHT4jchJ0Upso052znF_0RyBGh8sg.JPEG/IMG%A3%DF6379.JPG?type=s3" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><span class="feed-body"><span class="feed-cat">심리검사</span><span class="feed-title">ADHD, 산만하다기보다, 레이더가 넓은 거예요</span><span class="feed-date">2026.12.28</span></span></a></li>
+            <li class="feed-item"><a href="https://blog.naver.com/restcenter/224533736126" target="_blank" rel="noopener"><img class="feed-thumb" src="https://blogthumb.pstatic.net/MjAyNjEyMjhfMTI1/MDAxNzk4NDMwNzAxOTk1._xZcDSa38qh600tGdS1HXNcj2GNMamnVFgmWuVhfYCUg.Xph5N9tFkFv0jOjYZ6h4EBrSxXCgdtSJd9vFyj95-yMg.JPEG/IMG%A3%DF6373.JPG?type=s3" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><span class="feed-body"><span class="feed-cat">도치의 마음상담실</span><span class="feed-title">ADHD, 시작이 어렵지만, 한 번 켜지면 엄청나죠</span><span class="feed-date">2026.12.28</span></span></a></li>
+            <li class="feed-item"><a href="https://blog.naver.com/restcenter/224533734926" target="_blank" rel="noopener"><img class="feed-thumb" src="https://blogthumb.pstatic.net/MjAyNjEyMjhfMTI1/MDAxNzk4NDMwNjY4OTAx.DgxbMZMH1iLb27tUh2FhCeVCy4ZkjZpDhfGEAhWPUG8g.T5ieWHC3jMVah6DYjTnK5Gis5SEGxfFyzJDWzmb5jfMg.JPEG/IMG%A3%DF6367.JPG?type=s3" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><span class="feed-body"><span class="feed-cat">도치의 마음상담실</span><span class="feed-title">ADHD, 어릴 때 많이 혼났던 아이가, 결국 해내더라고요</span><span class="feed-date">2026.12.28</span></span></a></li>
+            <!-- BLOG_LATEST_END -->
+            </ul>
+            <a class="ch-btn ch-btn--blog" href="https://blog.naver.com/restcenter" target="_blank" rel="noopener">블로그에서 더 보기 →</a>
+          </article>
+
+          <article class="channel-card">
+            <header class="ch-head">
+              <span class="ch-badge ch-badge--ig" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <div>
+                <p class="ch-name">인스타그램 @brightyouandme</p>
+                <p class="ch-sub">도치의 심리 이야기 · 매일 새 릴스</p>
+              </div>
+            </header>
+            <ul class="ch-feed" id="ig-feed">
+            <!-- IG_LATEST_START -->
+            <li class="feed-item feed-item--ig"><a href="https://www.instagram.com/brightyouandme/reel/Dhg6NvAs2kp/" target="_blank" rel="noopener"><span class="ig-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="feed-body"><span class="feed-cat feed-cat--ig">릴스</span><span class="feed-title">사춘기, 변덕스러운 게 아니라 모순의 시기입니다</span><span class="feed-date">2026.12.29</span></span></a></li>
+            <li class="feed-item feed-item--ig"><a href="https://www.instagram.com/brightyouandme/reel/DhgnMnaM3tm/" target="_blank" rel="noopener"><span class="ig-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="feed-body"><span class="feed-cat feed-cat--ig">릴스</span><span class="feed-title">설거지할 때 화가 나는 이유</span><span class="feed-date">2026.12.29</span></span></a></li>
+            <li class="feed-item feed-item--ig"><a href="https://www.instagram.com/brightyouandme/reel/DhfQNLQsmpw/" target="_blank" rel="noopener"><span class="ig-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="feed-body"><span class="feed-cat feed-cat--ig">릴스</span><span class="feed-title">ADHD여도 할 수 있어요 1편: 산만한 게 아니라, 레이더가 넓은 거예요</span><span class="feed-date">2026.12.28</span></span></a></li>
+            <!-- IG_LATEST_END -->
+            </ul>
+            <a class="ch-btn ch-btn--ig" href="https://www.instagram.com/brightyouandme/" target="_blank" rel="noopener">인스타그램에서 보기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="partner">
       <div class="wrap">
         <div class="partner-banner">
